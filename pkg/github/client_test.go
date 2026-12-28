@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	gogithub "github.com/google/go-github/v93/github"
+	gogithub "github.com/google/go-github/v94/github"
 )
 
 func newTestClient(t *testing.T) *Client {
